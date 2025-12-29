@@ -55,6 +55,15 @@ stackoverflow.com
 └── README.md
 ```
 
+## ⚠️ Note
+
+The `upload_project` file/folder is **only for my Coding Ninjas project assignment submission**.
+
+- It is **not required** for running or understanding this project.
+- Please **ignore it while cloning or reviewing** the repository.
+- It has **no impact** on the actual implementation or functionality.
+
+
 🙌 License
 
 Feel free to use and modify this project!
